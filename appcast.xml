@@ -3,20 +3,20 @@
   <channel>
     <title>PHIBABox 更新</title>
     <item>
-      <title>PHIBABox 0.4.57</title>
-      <sparkle:version>84</sparkle:version>
-      <sparkle:shortVersionString>0.4.57</sparkle:shortVersionString>
+      <title>PHIBABox 0.4.58</title>
+      <sparkle:version>85</sparkle:version>
+      <sparkle:shortVersionString>0.4.58</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>12.0.0</sparkle:minimumSystemVersion>
-      <description>&lt;pre&gt;# PHIBABox 0.4.57
+      <description>&lt;pre&gt;# PHIBABox 0.4.58
 
-- 音乐列表整行与详情封面支持原生文件拖拽，拖出保留音乐名称、格式和原始音频内容。
-- 音乐试听新增实时示波器，波形跟随播放进度和应用音量；暂停、静音或停止时回到直线，支持减少动态效果。
-- 每首音乐可设置独立的标签文案和颜色，同步显示在音乐条目及封面右上角，点击即可编辑或移除。
-- 音乐标签随资料库保存和迁移，改名、重复导入后保留，不修改原始音频文件。
-- 浏览器采集助手继续使用 0.3.2。
+- 音乐收藏采用条目内播放按钮，移除右侧独立播放器；实时示波器融入条目右侧背景并渐隐，进度与音量通过小型弹层控制。
+- 每个文件夹独立记住缩略图预览比例，切换文件夹或重启后恢复，调整一个文件夹不会影响其他文件夹。
+- 保留音乐封面、独立颜色标签、原生文件拖拽和右键操作。
+
+适用于 Apple Silicon Mac。浏览器采集助手保持 0.3.2。本安装包沿用固定自分发签名及更新签名。
 &lt;/pre&gt;</description>
-      <pubDate>Fri, 04 Dec 2026 05:28:35 +0000</pubDate>
-      <enclosure url="https://phiba.jdad.online/downloads/PHIBABox-0.4.57-arm64.zip" length="16232934" type="application/octet-stream" sparkle:edSignature="yTeLqgvoRysAIK6KV06GVtn1p3GsPlTAH/uvtTmisRSdNNlLZIIjlwzRKlsaQzMgsvA9ri8tV5SWBWMVNZg1AA==" />
+      <pubDate>Fri, 04 Dec 2026 07:48:44 +0000</pubDate>
+      <enclosure url="https://phiba.jdad.online/downloads/PHIBABox-0.4.58-arm64.zip" length="16220836" type="application/octet-stream" sparkle:edSignature="rD6m+udvQJi4XYzq032iKKNZQmsPpn/QXjEJ+3xMr8JoUeP0sawK29iEgvLtWaNfH4jyu7FzNs1YS6EV2s8TAQ==" />
     </item>
   </channel>
 </rss>
