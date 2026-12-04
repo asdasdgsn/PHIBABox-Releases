@@ -3,20 +3,20 @@
   <channel>
     <title>PHIBABox 更新</title>
     <item>
-      <title>PHIBABox 0.4.55</title>
-      <sparkle:version>82</sparkle:version>
-      <sparkle:shortVersionString>0.4.55</sparkle:shortVersionString>
+      <title>PHIBABox 0.4.56</title>
+      <sparkle:version>83</sparkle:version>
+      <sparkle:shortVersionString>0.4.56</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>12.0.0</sparkle:minimumSystemVersion>
-      <description>&lt;pre&gt;# PHIBABox0.4.55
+      <description>&lt;pre&gt;# PHIBABox 0.4.56
 
-- 字体收藏优先显示字体内置的中文名称，没有中文名称时保留原名称。
-- 已收藏字体也会重新读取名称，无需重新导入。
-- 同一家族不同字重中只要有中文名称，家族标题就优先显示中文。
-- 保留英文名称及PostScript名称搜索，不改变字体家族分组、字重预览或原始文件。
-- 浏览器采集助手继续使用0.3.2。
+- 新增音乐素材库，支持导入或拖入音频、命名、搜索、试听、进度与音量控制、拖出和导出；有内嵌专辑封面时自动显示。
+- 音乐收藏随整库归档迁移，与图片素材分开管理。
+- 文档入口分为「文本文档」与「AI 提示词」，已有内容按类型归类，分类独立统计和搜索。
+- 按住 Command 点击顶层文件夹的折叠箭头可收起全部文件夹；点击子级的折叠箭头则收起其直属父级下的所有子文件夹。
+- 浏览器采集助手继续使用 0.3.2。
 &lt;/pre&gt;</description>
-      <pubDate>Mon, 30 Nov 2026 02:45:12 +0000</pubDate>
-      <enclosure url="https://phiba.jdad.online/downloads/PHIBABox-0.4.55-arm64.zip" length="15974439" type="application/octet-stream" sparkle:edSignature="CYj1xgvrMh1UzdE/u43+E85yDkSyWvogRMJfhkeQnBHxsqfcd1pLQt7bZ7JylAdy1t+q8f+qMuAMTIj7oF47Dw==" />
+      <pubDate>Fri, 04 Dec 2026 02:58:33 +0000</pubDate>
+      <enclosure url="https://phiba.jdad.online/downloads/PHIBABox-0.4.56-arm64.zip" length="16158189" type="application/octet-stream" sparkle:edSignature="n4ygG2HcP0YHzk5R9uLEJu8ILgG88UNeHHURiHpRaZ5kSpIb+YNoetvvRF0iOX1LXN8BNeTdXOHGkCxDv/jYDg==" />
     </item>
   </channel>
 </rss>
